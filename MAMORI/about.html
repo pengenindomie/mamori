@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Kopibara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Definisi Warna dan Font Kustom */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #301A1A; /* Cokelat Sangat Gelap */
+            color: #E0E0E0; /* Teks Putih Off */
+            overflow-x: hidden; /* Mencegah scrollbar horizontal di seluruh halaman */
+        }
+        .text-caramel { color: #AA6C39; }
+        .bg-caramel { background-color: #AA6C39; }
+        .hover\:bg-caramel\/80:hover { background-color: rgba(170, 108, 57, 0.8); }
+        .font-title { font-family: 'Playfair Display', serif; }
+        
+        /* Hero Section About Us dengan Background Image */
+        .bg-about-hero {
+            background-image: url('assets/images/about-hero-harvest.jpg'); /* GANTI DENGAN PATH FOTO ANDA */
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            min-height: 50vh; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1;
+        }
+        /* Overlay Gelap pada Hero Image */
+        .bg-about-hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(48, 26, 26, 0.75); /* Cokelat gelap 75% opacity */
+            z-index: -1;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header class="bg-black/80 absolute w-full z-30">
+        <nav class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+            <a href="index.html" class="flex-shrink-0 text-2xl font-bold font-title text-caramel tracking-wider">KOPIBARA</a>
+            <div class="space-x-8 hidden md:flex text-sm font-semibold text-white">
+                <a href="index.html" class="hover:text-caramel transition duration-200">HOME</a>
+                <a href="about.html" class="text-caramel border-b-2 border-caramel">ABOUT US</a>
+                <a href="products-bean.html" class="hover:text-caramel transition duration-200">THE COFFEE BEAN</a>
+                <a href="products-leaf.html" class="hover:text-caramel transition duration-200">THE COFFEE LEAF</a>
+                <a href="distribution.html" class="hover:text-caramel transition duration-200">DISTRIBUTION</a>
+                <a href="contact.html" class="hover:text-caramel transition duration-200">CONTACTS</a>
+            </div>
+            <div class="md:hidden">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-about-hero text-white pt-24 pb-16 md:pt-48 md:pb-32">
+            <div class="max-w-4xl mx-auto px-4 text-center z-10">
+                <p class="text-sm uppercase tracking-widest text-caramel mb-2">Our Story</p>
+                <h1 class="text-5xl md:text-6xl font-title font-bold">About Us</h1>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24 max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-12 items-center">
+                <div class="md:col-span-1 flex justify-center">
+                    <img src="assets/images/logo-kopibara-green.png" alt="Logo Kopibara" class="w-40 h-auto"> 
+                </div>
+                <div class="md:col-span-2 text-justify">
+                    <p class="text-lg mb-4">
+                        Kopibara didirikan pada tahun 2020 dengan visi untuk membawa kekayaan dan kompleksitas cita rasa kopi Indonesia ke pasar global. Kami fokus pada seleksi biji kopi Arabika dan Robusta Grade A dari hulu ke hilir.
+                    </p>
+                    <p class="text-sm text-gray-400">
+                        Kami percaya bahwa kopi yang hebat berasal dari praktik pertanian yang berkelanjutan, integritas, dan transparansi. Kami bekerja sama secara langsung dengan petani untuk memastikan kualitas tertinggi dan memastikan dampak sosial serta lingkungan yang positif di setiap rantai pasok kami.
+                    </p>
+                    <a href="#" class="mt-6 inline-block text-sm font-semibold uppercase tracking-wider text-caramel hover:text-white transition duration-300 border-b border-caramel">
+                        Unduh Company Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-16 md:py-24 bg-[#200F0F] border-t border-b border-gray-800">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-4xl font-title font-bold text-center text-white mb-12">The Founder</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <h3 class="text-2xl font-semibold text-caramel mb-4">MAMORI SIREGAR</h3>
+                        <p class="mb-4 text-sm text-gray-300">
+                            Sebagai seorang penggemar kopi dan pengusaha yang bersemangat, Mamori Siregar memulai Kopibara setelah bertahun-tahun melakukan riset mendalam di sektor pertanian dan perdagangan komoditas. Visi utamanya adalah membangun merek kopi premium Indonesia yang berakar pada kualitas, keberlanjutan, dan inovasi.
+                        </p>
+                        <p class="text-sm text-gray-300">
+                            Keahlian Mamori tidak hanya terletak pada pengadaan biji kopi terbaik, tetapi juga dalam membangun kemitraan yang kuat dengan para *roaster* dan distributor global, memastikan bahwa setiap cangkir kopi Kopibara menceritakan kisah integritas dari biji hingga cangkir.
+                        </p>
+                        <div class="flex space-x-4 mt-6 text-caramel">
+                            <a href="#" class="hover:text-white transition duration-200">F</a> 
+                            <a href="#" class="hover:text-white transition duration-200">I</a>
+                            <a href="#" class="hover:text-white transition duration-200">L</a>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <img src="assets/images/founder-portrait.jpg" alt="Foto Founder Mamori Siregar" class="w-full h-auto object-cover rounded-xl shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24 max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-title font-bold text-center text-white mb-16">Our Brand & Commitment</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="text-center p-6 border border-gray-700 rounded-lg bg-[#301A1A] shadow-xl">
+                    <h3 class="text-3xl font-title font-bold text-caramel mb-3">Visi</h3>
+                    <p class="text-sm text-gray-400">Menjadi merek kopi premium Indonesia yang paling terpercaya dan dikenal secara global karena kualitas, integritas, dan praktik berkelanjutan.</p>
+                </div>
+                <div class="text-center p-6 border border-gray-700 rounded-lg bg-[#301A1A] shadow-xl">
+                    <h3 class="text-3xl font-title font-bold text-caramel mb-3">Misi</h3>
+                    <ul class="text-sm text-gray-400 list-disc list-inside space-y-2 text-left">
+                        <li>Memastikan 100% biji kopi Grade A dari petani mitra.</li>
+                        <li>Membangun kemitraan jangka panjang dan adil dengan petani.</li>
+                        <li>Mendorong inovasi dalam proses pengolahan kopi.</li>
+                    </ul>
+                </div>
+                <div class="text-center p-6 border border-gray-700 rounded-lg bg-[#301A1A] shadow-xl">
+                    <h3 class="text-3xl font-title font-bold text-caramel mb-3">ALFEE</h3>
+                    <p class="text-sm text-gray-400 font-semibold mb-2">"ALFEE" - Grade A Indonesian Coffee</p>
+                    <p class="text-xs text-gray-500">Filosofi yang mewakili kualitas terbaik dan komitmen tak tergoyahkan kami terhadap mutu kopi Indonesia.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24 bg-[#200F0F] border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-4xl font-title font-bold text-center text-white mb-12">Our Address</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-caramel mb-4">Head Office - Kopibara Inc.</h3>
+                        <p class="text-sm text-gray-400 mb-2">Jl. Kopi Nikmat No. 123, Blok C, Jakarta Selatan</p>
+                        <p class="text-sm text-gray-400 mb-2">Indonesia</p>
+                        <p class="text-sm text-caramel mt-4 font-semibold">Email: info@kopibara.id</p>
+                        <p class="text-sm text-caramel">Phone: +62 812-3456-7890</p>
+                    </div>
+                    <div class="h-64 rounded-xl overflow-hidden shadow-2xl border-2 border-caramel">
+                        <img src="assets/images/map-placeholder.jpg" alt="Lokasi Kantor Kopibara di Jakarta" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#200F0F] py-12 md:py-16 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-2 md:grid-cols-5 gap-8 text-sm">
+            
+            <div class="col-span-2 md:col-span-2">
+                <h3 class="text-xl font-title font-bold text-caramel tracking-wider mb-4">KOPIBARA</h3>
+                <p class="text-xs text-gray-500 mb-4">
+                    Grade A Indonesian Coffee: Quality, Integrity, Sustainability.
+                </p>
+                <div class="flex space-x-3 text-caramel">
+                    <a href="#" class="hover:text-white transition duration-200">F</a>
+                    <a href="#" class="hover:text-white transition duration-200">I</a>
+                    <a href="#" class="hover:text-white transition duration-200">L</a>
+                </div>
+            </div>
+            
+            <div class="col-span-1">
+                <h4 class="font-semibold text-white mb-4">NAVIGASI</h4>
+                <ul class="space-y-2 text-gray-400 text-xs">
+                    <li><a href="index.html" class="hover:text-caramel">Home</a></li>
+                    <li><a href="about.html" class="hover:text-caramel">About Us</a></li>
+                    <li><a href="products-bean.html" class="hover:text-caramel">Products</a></li>
+                    <li><a href="contact.html" class="hover:text-caramel">Contacts</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-span-1">
+                <h4 class="font-semibold text-white mb-4">KONTAK</h4>
+                <ul class="space-y-2 text-gray-400 text-xs">
+                    <li><p>info@kopibara.id</p></li>
+                    <li><p>+62 812-3456-7890</p></li>
+                    <li><p>Jakarta, Indonesia</p></li>
+                </ul>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+                <h4 class="font-semibold text-white mb-4">LEGAL</h4>
+                <ul class="space-y-2 text-gray-400 text-xs">
+                    <li><a href="#" class="hover:text-caramel">Terms of Service</a></li>
+                    <li><a href="#" class="hover:text-caramel">Privacy Policy</a></li>
+                </ul>
+            </div>
+            
+        </div>
+
+        <div class="mt-12 pt-4 border-t border-gray-800 text-center max-w-7xl mx-auto px-4">
+            <p class="text-xs text-gray-500">&copy; 2025 Kopibara. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

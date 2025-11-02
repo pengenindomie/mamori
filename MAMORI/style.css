@@ -1,0 +1,14 @@
+body {
+    background-image: asset(url('assets/image/harvestbijikopi.jpg'));
+ }
+
+ /* Sembunyikan Scroll Bar untuk Webkit (Chrome, Safari, Edge) */
+#card-gallery::-webkit-scrollbar {
+    display: none; /* Menyembunyikan scroll bar */
+}
+
+/* Sembunyikan Scroll Bar untuk Firefox */
+#card-gallery {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
